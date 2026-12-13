@@ -7,7 +7,7 @@
 **Risk tier:** High
 **Recommendation:** **Conditional approval** — see Section 8 for conditions
 **Next review:** January 2027, or sooner on material change or serious incident
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 **Companion documents:** Appendix B (AI Impact Assessment — the people/equity side of this same system); Appendix A (Framework Crosswalk — NIST AI RMF / ISO 42001 mapping); Appendix C (Controls & Evidence Matrix).
 
 ## 1. System description

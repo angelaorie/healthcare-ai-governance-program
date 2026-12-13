@@ -5,7 +5,7 @@
 **As of:** October 2026 (sample)
 **Review cycle:** Monthly check by the AI Governance Lead; full review quarterly with the dashboard
 **Purpose:** Turn "we have governance" into something auditable. Every control in this program appears here with one owner, the evidence that proves it operated, and how often that evidence is checked. A control without evidence is an aspiration, not a control.
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## How to use this matrix
 

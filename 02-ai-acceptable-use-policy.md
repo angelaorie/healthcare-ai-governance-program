@@ -5,7 +5,7 @@
 **Owner:** AI Governance Lead, with Privacy Officer and Chief Information Security Officer
 **Effective date:** October 2026 (sample)
 **Review cycle:** Annual
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. Purpose
 

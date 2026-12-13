@@ -7,7 +7,7 @@
 **Assessor:** AI Governance Lead, with Chief Information Security Officer, Privacy Officer, and Legal & Compliance
 **Overall score:** 78 / 100 — **Conditional approval** (see Section 7)
 **Next re-assessment:** October 2027, or sooner on material change
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. Vendor and scope summary
 
@@ -57,7 +57,7 @@
 | Subcontractor flow-down | Subprocessors bound by equivalent protections |
 | Change notice | 60 days' notice for material changes to model, data practices, or subprocessors |
 | Termination / exit | Data return within 30 days; deletion certification within 60 days; continued protection obligations survive termination |
-| Liability and insurance | Per hospital contracting standards — reviewed by Legal (detail not reproduced in this portfolio sample) |
+| Liability and insurance | Per hospital contracting standards — reviewed by Legal (detail held by Legal) |
 
 **Gap:** BAA must be fully executed before go-live (Condition 2 in Deliverable 4). Assessment does not substitute for Legal review.
 

@@ -7,7 +7,7 @@
 **Companion document:** Deliverable 4 (AI Risk Assessment) — read them together. The risk assessment asks "what could go wrong for the hospital"; this impact assessment asks "what does this system do to people."
 **Recommendation:** Proceed under the conditional approval in Deliverable 4, subject to the mitigations in §7
 **Next review:** January 2027 (with the pilot review), or sooner on material change
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. What is being assessed, and why it needs an impact assessment
 

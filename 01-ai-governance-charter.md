@@ -5,7 +5,7 @@
 **Owner:** AI Governance Lead
 **Approver:** AI Governance Committee
 **Review cycle:** Annual, or sooner after a serious AI incident or major regulatory change
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. Purpose
 
@@ -97,6 +97,6 @@ This charter establishes how Northstar State Hospital governs artificial intelli
 
 | Version | Date | Change |
 |---------|------|--------|
-| 1.0 | October 2026 (sample) | Initial portfolio version |
+| 1.0 | October 2026 (sample) | Initial version |
 
 *End of Deliverable 1.*

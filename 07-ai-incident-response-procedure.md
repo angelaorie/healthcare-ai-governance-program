@@ -5,7 +5,7 @@
 **Applies to:** All AI systems in the inventory (Deliverable 3)
 **Effective date:** October 2026 (sample)
 **Review cycle:** Annual, and after every SEV-1 or SEV-2 incident
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. Purpose
 

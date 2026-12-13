@@ -3,13 +3,13 @@
 **Organization:** Northstar State Hospital (fictional — sample data)
 **Reporting period:** Q3 2026 (sample) — as of October 2026
 **Prepared by:** AI Governance Lead, for the AI Governance Committee and executive leadership
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## How to read this dashboard
 
 One page, four questions: What AI are we running? What are the top risks? Where are the gaps? What decisions do you need to make? Everything below traces back to the other deliverables — no number here appears from nowhere.
 
-## 1. Portfolio at a glance
+## 1. Program at a glance
 
 | Measure | Value (sample) | Source |
 |---------|----------------|--------|

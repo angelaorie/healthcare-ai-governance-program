@@ -4,7 +4,7 @@
 **Owner:** AI Governance Lead
 **As of:** October 2026 (sample)
 **Review cycle:** Monthly update; full completeness review quarterly
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## 1. How to read this inventory
 
@@ -35,7 +35,7 @@ Tier is set by the **highest** applicable factor: a system that is low-impact op
 | AI-009 | De-identification tool for research datasets | Internal | Privacy Officer | Remove identifiers from datasets before research use | Clinical datasets (pre-de-identification) | Yes — before processing | Medium | Conditional approval | Jan 2027 |
 | AI-010 | Staff scheduling / workforce optimization | ShiftSmart (third-party) | Human Resources Director | Forecast staffing needs and optimize shift schedules | Staff schedules, credentials, availability | No patient data | Low | Approved | Jul 2027 |
 
-**Portfolio summary (sample):** 10 systems — 4 High, 4 Medium, 2 Low. Approval: 6 approved, 3 conditional, 1 under review. These totals are carried into the Executive Dashboard (Deliverable 8).
+**Summary:** 10 systems — 4 High, 4 Medium, 2 Low. Approval: 6 approved, 3 conditional, 1 under review. These totals are carried into the Executive Dashboard (Deliverable 8).
 
 ## 3. What each column means (data dictionary)
 
@@ -58,7 +58,7 @@ These were found during the discovery sweep. Recording them is a success, not a 
 | Public image-generation tool | Patient education handouts | Reviewed; approved for non-patient, non-clinical illustration only, with attribution and clinical review |
 | Personal transcription app | Recording clinic visits | Prohibited; replaced by approved scribe pathway (AI-001) |
 
-**Lesson for the portfolio:** Governance is not just approving good tools — it is finding the tools people already use and giving them a safe alternative. A ban with no alternative fails.
+**Note:** Governance is not just approving good tools — it is finding the tools people already use and giving them a safe alternative. A ban with no alternative fails.
 
 ## 5. Intake — how a new system gets added
 

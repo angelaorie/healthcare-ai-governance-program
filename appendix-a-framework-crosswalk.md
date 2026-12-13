@@ -1,8 +1,8 @@
 # Appendix A — Framework Crosswalk: NIST AI RMF + ISO/IEC 42001
 
 **Organization:** Northstar State Hospital (fictional — sample data)
-**Purpose:** Show, not just claim, how this program aligns to the two frameworks in the learning plan. A reviewer should be able to trace any framework requirement to the deliverable that satisfies it.
-**Status:** Portfolio demonstration — function- and clause-level mapping, not a certification audit. Formal certification against ISO/IEC 42001 would require an accredited assessor.
+**Purpose:** Map each program deliverable to NIST AI RMF functions and ISO/IEC 42001 clauses, so framework alignment can be traced rather than asserted.
+**Status:** Function- and clause-level mapping; not a certification audit. Formal certification against ISO/IEC 42001 would require an accredited assessor.
 **Companion documents:** Deliverables 1–8; Appendix C (Controls & Evidence Matrix).
 
 ## Part 1 — NIST AI Risk Management Framework (AI RMF 1.0)
@@ -88,6 +88,6 @@ ISO/IEC 42001 uses the standard management-system structure (Clauses 4–10, sha
 
 - **NIST AI RMF tells you what good risk management looks like** (govern, map, measure, manage). **ISO/IEC 42001 tells you how to run it as a repeatable system** (scope, leadership, planning, operation, evaluation, improvement). This program uses both: the RMF shapes the thinking, 42001 shapes the machinery.
 - **HIPAA sits underneath both for healthcare:** it supplies the legal floor for privacy and security risk analysis. Where this program cites HIPAA concepts (minimum necessary data, BAA, breach determination), it is applying the frameworks to a healthcare context, not adding a third framework.
-- **What this crosswalk is not:** It is not a claim of ISO certification, and it is not a clause-by-clause audit. It is a portfolio demonstration that the author can map real program artifacts to real framework requirements — which is exactly the skill employers test in AI governance interviews.
+- **Scope:** This crosswalk maps program artifacts to framework requirements at function and clause level. It is not a claim of ISO certification and not a substitute for an accredited audit.
 
 *End of Appendix A.*

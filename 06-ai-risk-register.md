@@ -5,7 +5,7 @@
 **As of:** October 2026 (sample)
 **Review cycle:** Monthly by the committee; High residual risks reviewed quarterly by executives
 **How to read it:** Likelihood × Impact gives the rating before controls (inherent) and after controls (residual). "Residual" is what the hospital actually lives with — it must be owned and reviewed, not just accepted silently.
-**Status:** Portfolio demonstration — not legal advice
+**Status:** Sample implementation (fictional data) — not legal advice
 
 ## Register
 
@@ -37,6 +37,6 @@
 2. **Controls must be verifiable.** "Staff are aware" is not a control. Training records, audit results, and attestations are.
 3. **Residual risk is a decision.** If residual risk is Medium or above, the committee records who accepted it and when.
 4. **New risks enter here first.** An incident, a vendor change, or a new system creates a register entry before it creates a meeting discussion.
-5. **Closed risks stay visible.** When a risk is closed, record why and keep the entry in the archive — reviewers want to see that risks actually get closed, not deleted.
+5. **Closed risks stay visible.** When a risk is closed, record why and keep the entry in the archive — the record shows risks were closed, not deleted.
 
 *End of Deliverable 6.*
